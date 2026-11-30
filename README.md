@@ -19,6 +19,10 @@
 </p>
 
 <p align="center">
+  <a href="https://www.producthunt.com/posts/heartlock?utm_source=badge-featured&utm_medium=badge&utm_source=badge-heartlock" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331530&theme=light" alt="heartlock - Give any project a heart.lock, frozen by humans, read by AI | Product Hunt" width="250" height="54"></a>
+</p>
+
+<p align="center">
   <a href="https://heart.zcurv.com">Beating</a> ·
   <a href="./SPEC.md">Spec</a> ·
   <a href="./heart.schema.json">Schema</a> ·
