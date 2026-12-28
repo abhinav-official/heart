@@ -2,6 +2,18 @@
 
 All notable changes to heartlock. Format: highlights first, grouped changes after, like Immich releases.
 
+## v0.1.3 - 2026-12-28
+
+### Highlights
+
+- README badges in heartlock red #C83E3B, from site source.
+
+### Documentation
+
+- docs: product colour badges
+
+**Full Changelog**: https://github.com/abhinav-official/heart/compare/v0.1.2...v0.1.3
+
 ## v0.1.2 - 2026-12-28
 
 ### Highlights
