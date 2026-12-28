@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/heartlock"><img src="https://img.shields.io/npm/v/heartlock" alt="npm version"></a>
-  <a href="https://www.npmjs.com/package/heartlock"><img src="https://img.shields.io/npm/dm/heartlock" alt="npm downloads"></a>
-  <a href="https://github.com/abhinav-official/heart/blob/main/LICENSE"><img src="https://img.shields.io/github/license/abhinav-official/heart" alt="MIT license"></a>
+  <a href="https://www.npmjs.com/package/heartlock"><img src="https://img.shields.io/npm/v/heartlock?color=C83E3B" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/heartlock"><img src="https://img.shields.io/npm/dm/heartlock?color=C83E3B" alt="npm downloads"></a>
+  <a href="https://github.com/abhinav-official/heart/blob/main/LICENSE"><img src="https://img.shields.io/github/license/abhinav-official/heart?color=C83E3B" alt="MIT license"></a>
   <a href="https://heart.zcurv.com"><img src="https://img.shields.io/badge/Beating-heart.zcurv.com-C83E3B" alt="Beating, the directory of projects with a heart"></a>
 </p>
 
