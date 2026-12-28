@@ -14,7 +14,6 @@
   <a href="https://www.npmjs.com/package/heartlock"><img src="https://img.shields.io/npm/v/heartlock" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/heartlock"><img src="https://img.shields.io/npm/dm/heartlock" alt="npm downloads"></a>
   <a href="https://github.com/abhinav-official/heart/blob/main/LICENSE"><img src="https://img.shields.io/github/license/abhinav-official/heart" alt="MIT license"></a>
-  <a href="https://github.com/abhinav-official/heart/stargazers"><img src="https://img.shields.io/github/stars/abhinav-official/heart" alt="GitHub stars"></a>
   <a href="https://heart.zcurv.com"><img src="https://img.shields.io/badge/Beating-heart.zcurv.com-C83E3B" alt="Beating, the directory of projects with a heart"></a>
 </p>
 
@@ -27,7 +26,9 @@
   <a href="./SPEC.md">Spec</a> ·
   <a href="./heart.schema.json">Schema</a> ·
   <a href="./CONTRIBUTING.md">Get listed</a> ·
-  <a href="https://www.npmjs.com/package/heartlock">npm</a>
+  <a href="https://www.npmjs.com/package/heartlock">npm</a> ·
+  <a href="./CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/abhinav-official/heart/releases">Releases</a>
 </p>
 
 <p align="center">
@@ -43,6 +44,14 @@
 > **whom:** Makers building with AI who do not want their projects to drift.
 
 That is the actual [`heart.lock`](./heart.lock) at the root of this repository, frozen on 25 November 2026. Every project that adopts heartlock starts the same way.
+
+## Highlights
+
+- One frozen file, three lines: what, why, whom
+- No tool writes it. Only a human freeze does
+- Append-only history, heartbeat date on every project
+- CLI for init, check, freeze, card, and drift
+- Beating directory lists maker-frozen projects
 
 ## Why heartlock
 
@@ -143,6 +152,10 @@ Releases publish to npm automatically from version tags, through npm trusted pub
 3. Push the tag: `git push origin v<version>`.
 
 The publish workflow checks the tag against `package.json`, runs typecheck, tests, and build, then publishes. If npm holds a release as a staged publish, approve it on the package page.
+
+## Changelog
+
+See [CHANGELOG.md](./CHANGELOG.md). Release notes follow the same format: highlights first, grouped changes after.
 
 ## License
 
